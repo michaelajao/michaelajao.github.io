@@ -49,6 +49,7 @@ export const AREAS: { id: AreaId; title: string; short: string; desc: string; wi
 ]
 
 export const NEWS: { date: string; text: string }[] = [
+  { date: 'Dec 2026', text: 'Earned a silver medal in Google’s Gemma 4 Developer Agent Competition on Kaggle.' },
   { date: '20 Oct 2026', text: 'Invited talk at the launch of the Centre for Doctoral Training in Artificial Intelligence, Coventry University: “From Student to Success: An AI Alumni Journey”.' },
   { date: 'Sep 2026', text: 'Endorsed by the Royal Academy of Engineering under UK Global Talent, Exceptional Promise.' },
   { date: 'Sep 2026', text: 'Started as Research Fellow on EVOLVE AI at Coventry University.' },
