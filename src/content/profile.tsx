@@ -3,13 +3,15 @@ import type { ReactNode } from 'react'
 export type Entry = { title: string; small?: ReactNode; when: string }
 
 export const ABOUT_PARAGRAPHS = [
-  'I am a Research Fellow at Coventry University and a Lecturer in Computing with QAHE. My work covers applied machine learning, generative AI and scientific modelling.',
-  'I lead AI research on EVOLVE AI, which models student engagement and academic risk to support early intervention. Before that I led machine learning and generative AI research on HOPE-MOVE, an Innovate UK digital health project, building participant dropout prediction and language models for facilitator support.',
+  'I am a Principal Engineer in Artificial Intelligence (AI) at Coventry University and a Lecturer in Computing with QAHE. My work covers applied machine learning, generative AI and scientific modelling.',
+  'I work with teams across the University and with external partners through the AI Adoption Lab, helping them define the problem and decide where AI can help, and I lead the technical work from prototyping and evaluation through to deployment.',
+  'Before that I led AI research on EVOLVE AI, which models student engagement and academic risk to support early intervention, and machine learning and generative AI research on HOPE-MOVE, an Innovate UK digital health project, building participant dropout prediction and language models for facilitator support.',
   'I also collaborate on physics-informed neural networks for cardiovascular blood flow, work that began during my PhD in Computational Science and Mathematical Modelling at Coventry.',
 ]
 
 export const ROLES: Entry[] = [
-  { title: 'Research Fellow, EVOLVE AI', small: 'Strategic Planning and Insight Office, Coventry University.', when: 'Sep 2026 – present' },
+  { title: 'Principal Engineer in Artificial Intelligence (AI)', small: 'Coventry University. Work with University teams and external partners through the AI Adoption Lab.', when: 'Dec 2026 – present' },
+  { title: 'Research Fellow, EVOLVE AI', small: 'Strategic Planning and Insight Office, Coventry University.', when: 'Sep 2026 – Nov 2026' },
   { title: 'Research Fellow, HOPE-MOVE', small: (
       <>
         Centre for Computational Science and Mathematical Modelling, Coventry University. Innovate UK-funded{' '}

@@ -11,8 +11,8 @@ const sans = Instrument_Sans({ subsets: ['latin'], axes: ['wdth'], variable: '--
 const serif = Newsreader({ subsets: ['latin'], style: ['normal', 'italic'], axes: ['opsz'], variable: '--f-serif', display: 'swap' })
 const mono = Geist_Mono({ subsets: ['latin'], variable: '--f-mono', display: 'swap' })
 
-const TITLE = 'Michael Ajao-Olarinoye | Research Fellow, Coventry University'
-const DESCRIPTION = 'Dr Michael Ajao-Olarinoye is a Research Fellow at Coventry University working on applied machine learning, generative AI and scientific modelling, including physics-informed neural networks for blood flow. Publications, talks, teaching and CV.'
+const TITLE = 'Michael Ajao-Olarinoye | Principal Engineer in AI, Coventry University'
+const DESCRIPTION = 'Dr Michael Ajao-Olarinoye is a Principal Engineer in AI at Coventry University working on applied machine learning, generative AI and scientific modelling, including physics-informed neural networks for blood flow. Publications, talks, teaching and CV.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     siteName: OWNER,
     type: 'profile',
     locale: 'en_GB',
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: `${OWNER}, Research Fellow at Coventry University` }],
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: `${OWNER}, Principal Engineer in AI at Coventry University` }],
   },
   twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: ['/og.png'] },
 }
@@ -49,7 +49,7 @@ const jsonLd = {
       '@id': `${SITE_URL}/#person`,
       name: OWNER,
       honorificPrefix: 'Dr',
-      jobTitle: 'Research Fellow',
+      jobTitle: 'Principal Engineer in Artificial Intelligence (AI)',
       identifier: { '@type': 'PropertyValue', propertyID: 'ORCID', value: '0000-0003-2763-8293' },
       affiliation: [
         { '@type': 'CollegeOrUniversity', name: 'Coventry University', url: 'https://www.coventry.ac.uk/' },

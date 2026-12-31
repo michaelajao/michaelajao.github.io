@@ -17,7 +17,7 @@ export default function Home() {
             <p className="mono muted">Applied machine learning · Generative AI · Scientific modelling</p>
             <h1 id="ac-name">Michael Ajao-Olarinoye</h1>
             <p className="ac-post">
-              <strong>Research Fellow</strong>, Coventry University
+              <strong>Principal Engineer in AI</strong>, Coventry University
               <br />
               <strong>Lecturer in Computing</strong>, QAHE
             </p>
