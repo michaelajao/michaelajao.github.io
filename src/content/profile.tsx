@@ -33,7 +33,7 @@ export const EDUCATION: Entry[] = [
 
 export const MEMBERSHIPS: Entry[] = [
   { title: 'Programme Committee member, 23rd IEEE ICMLA', when: '2024' },
-  { title: 'Associate Fellow of the Higher Education Academy (AFHEA)', when: '2024 – present' },
+  { title: 'Associate Fellow of the Higher Education Academy (AFHEA)', when: 'Sep 2023 – present' },
   { title: 'Royal Statistical Society e-Student Member', when: '2024 – present' },
   { title: 'IEEE Student Member', when: '2021 – present' },
   { title: 'Chartered Management Institute (CMI)', small: 'Level 7 Certificate in Strategic Management and Leadership; Level 7 Award in Professional Consulting.', when: '2021' },
