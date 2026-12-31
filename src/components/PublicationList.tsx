@@ -22,7 +22,7 @@ function Authors({ names }: { names: string[] }) {
   return (
     <p className="pub-authors">
       {names.map((n, i) => (
-        <span key={n}>
+        <span key={`${i}-${n}`}>
           {i ? ', ' : ''}
           {n === OWN_NAME ? <strong>{n}</strong> : n}
         </span>
