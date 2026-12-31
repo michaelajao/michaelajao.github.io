@@ -77,5 +77,5 @@ export const TALKS: Talk[] = [
   { date: '2023', head: 'Conference presentation, CSMM 1st Annual Conference, Coventry', sub: 'Computational science, mathematical modelling and AI applications', tag: 'Talk', className: talk },
   { date: '26–27 Apr 2022', head: 'Poster, Doctoral Capability and Development Conference (DCAD22), Coventry University', sub: 'Allocating medical resources (vaccine) to control a pandemic', tag: 'Poster', className: talk },
   { date: 'May 2021', head: 'PhD Studentship Award, Coventry University', sub: 'Fully funded studentship at CSMM to research resource allocation during pandemics', tag: 'Award', className: honour },
-  { date: 'Oct 2017', head: 'Third Place, Community Development Project, KWASU Entrepreneurship and Innovation Challenge', sub: 'Led a project on youth empowerment through technology', tag: 'Award', className: honour },
+  { date: 'Feb 2014', head: 'Third Place, Community Development Project, KWASU Entrepreneurship and Innovation Challenge', sub: 'Led a project on youth empowerment through technology', tag: 'Award', className: honour },
 ]
